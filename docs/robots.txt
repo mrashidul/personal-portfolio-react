@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mrashidul.github.io/personal-portfolio-react/sitemap.xml
